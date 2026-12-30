@@ -67,9 +67,14 @@ nav_order: 3
       <p class="research-lead">We investigate how AI and data-intensive workloads can use emerging architectures, with a focus on wafer-scale engines. Through performance characterization and algorithm–hardware co-design, we study how computation, memory, and on-chip communication interact, and develop methods suited to each architecture.</p>
       <ul class="research-projects">
         <li>
-          <h3><a href="https://github.com/Picomp-lab/WaferVS" target="_blank" rel="noopener noreferrer">Selectivity Inversion</a></h3>
+          <h3><a href="https://github.com/Picomp-lab/WaferVS" target="_blank" rel="noopener noreferrer">WaferVS</a></h3>
           <p class="research-venue">HPCA 2027</p>
-          <p>Vector search indexes save time by scoring fewer vectors. On a wafer-scale engine, we show that this can backfire: irregular communication can make an index slower than scanning everything.</p>
+          <p>Vector search indexes save time by scoring fewer vectors. WaferVS shows that this can backfire on a wafer-scale engine, where irregular communication can make an index slower than scanning everything.</p>
+        </li>
+        <li>
+          <h3><a href="https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap282.html" target="_blank" rel="noopener noreferrer">SZ-Gen</a></h3>
+          <p class="research-venue">SC 2026</p>
+          <p>LLM agents have seen little code for wafer-scale chips and often fail on them. SZ-Gen gives agents details of the target hardware, profiling feedback, and independent validation as they port compression code to Cerebras.</p>
         </li>
         <li>
           <h3><a href="https://doi.org/10.1145/3731599.3767395" target="_blank" rel="noopener noreferrer">Phoenix</a></h3>
