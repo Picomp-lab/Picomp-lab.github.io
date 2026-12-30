@@ -1091,10 +1091,11 @@ h3 {
 // Research
 
 .research-intro {
-  max-width: 42rem;
-  margin-bottom: 2.25rem;
-  font-size: 1.25rem;
-  line-height: 1.5;
+  max-width: 52rem;
+  margin: 0 0 2.25rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
 }
 
 .research-grid {
@@ -1139,8 +1140,8 @@ h3 {
 }
 
 .research-lead {
-  font-size: 1.05rem;
-  line-height: 1.5;
+  font-size: 1rem;
+  line-height: 1.55;
 }
 
 .research-projects {
@@ -1189,6 +1190,10 @@ h3 {
 }
 
 @media (max-width: 767px) {
+  .research-intro {
+    font-size: 1.9rem;
+  }
+
   .research-grid {
     grid-template-columns: minmax(0, 1fr);
   }

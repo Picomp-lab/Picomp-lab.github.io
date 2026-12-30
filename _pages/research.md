@@ -6,7 +6,7 @@ nav: true
 nav_order: 3
 ---
 
-<p class="research-intro">We make large-scale AI and scientific computing faster, leaner, and more dependable.</p>
+<h1 class="research-intro">We make large-scale AI and scientific computing faster, leaner, and more dependable.</h1>
 
 <div class="research-grid">
   <div class="research-column">
@@ -14,7 +14,7 @@ nav_order: 3
     <img src="{{ '/assets/img/research/gpu-die.webp' | relative_url }}" alt="Close-up of an NVIDIA GPU die" width="1100" height="520" loading="lazy">
     <div class="research-card-body">
       <h2>Efficient LLM and ML Systems</h2>
-      <p class="research-lead">We help large models train and serve within limited GPU memory.</p>
+      <p class="research-lead">We design system software for training and serving large language models and other machine learning workloads. Our research spans memory optimization, parallel execution, scheduling, and runtime adaptation, with the goal of improving performance and resource efficiency on modern GPU systems.</p>
       <ul class="research-projects">
         <li>
           <h3>PeakPilot</h3>
@@ -43,7 +43,7 @@ nav_order: 3
     <img src="{{ '/assets/img/research/frontier-supercomputer.webp' | relative_url }}" alt="Rows of cabinets in the Frontier supercomputer" width="1100" height="520" loading="lazy">
     <div class="research-card-body">
       <h2>LLM Agents for HPC</h2>
-      <p class="research-lead">We study whether AI agents can write scientific code that is fast as well as correct.</p>
+      <p class="research-lead">We study how large language models can automate the development, translation, and optimization of high-performance scientific software. Our work combines rigorous benchmarking with multi-agent workflows that use profiling and validation to produce correct, efficient code across heterogeneous architectures.</p>
       <ul class="research-projects">
         <li>
           <h3><a href="https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap282.html" target="_blank" rel="noopener noreferrer">SZ-Gen</a></h3>
@@ -64,7 +64,7 @@ nav_order: 3
     <img src="{{ '/assets/img/research/silicon-wafer.webp' | relative_url }}" alt="Silicon wafer covered with chips, reflecting rainbow colors" width="1100" height="520" loading="lazy">
     <div class="research-card-body">
       <h2>Emerging AI Accelerators</h2>
-      <p class="research-lead">We rethink algorithms for wafer-scale chips, where moving data can cost more than computing on it.</p>
+      <p class="research-lead">We investigate how AI and data-intensive workloads can use emerging architectures, with a focus on wafer-scale engines. Through performance characterization and algorithm–hardware co-design, we study how computation, memory, and on-chip communication interact, and develop methods suited to each architecture.</p>
       <ul class="research-projects">
         <li>
           <h3><a href="https://github.com/Picomp-lab/WaferVS" target="_blank" rel="noopener noreferrer">Selectivity Inversion</a></h3>
@@ -83,7 +83,7 @@ nav_order: 3
     <img src="{{ '/assets/img/research/hurricane-isabel.webp' | relative_url }}" alt="Eye of Hurricane Isabel seen from the International Space Station" width="1100" height="520" loading="lazy">
     <div class="research-card-body">
       <h2>AI for Science</h2>
-      <p class="research-lead">We build learned models that stand in for costly simulations, and check when they can be trusted.</p>
+      <p class="research-lead">We develop machine learning methods that accelerate scientific simulation and discovery. Our research covers surrogate modeling, model compression, generative modeling, and reliability, and integrates learned models with numerical solvers in applications such as power grids, fluid dynamics, and hurricane forecasting.</p>
       <ul class="research-projects">
         <li>
           <h3><a href="https://doi.org/10.1109/IPDPS65963.2026.00061" target="_blank" rel="noopener noreferrer">LUMOS</a></h3>
