@@ -1091,27 +1091,31 @@ h3 {
 // Research
 
 .research-intro {
-  margin-bottom: 2.5rem;
-  font-size: 1.1rem;
+  max-width: 46rem;
+  margin-bottom: 3rem;
+  font-size: 1.2rem;
+  line-height: 1.55;
 }
 
 .research-theme {
   display: grid;
-  grid-template-columns: 20rem minmax(0, 1fr);
-  gap: 2rem;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 3rem;
   align-items: start;
-  border-top: 1px solid var(--global-divider-color);
-  padding: 2rem 0;
+  margin-bottom: 4.5rem;
   scroll-margin-top: 5rem;
 
   h2 {
-    margin: 0 0 0.35rem;
-    font-size: 1.5rem;
+    margin: 0 0 0.75rem;
+    font-size: 1.75rem;
     font-weight: 700;
+    line-height: 1.2;
   }
 
   h3 {
-    margin: 1.1rem 0 0.5rem;
+    margin: 1.5rem 0 0;
+    border-bottom: 1px solid var(--global-divider-color);
+    padding-bottom: 0.5rem;
     font-size: 1rem;
     font-weight: 600;
   }
@@ -1123,24 +1127,20 @@ h3 {
 
 .research-figure {
   margin: 0;
-  overflow: hidden;
-  border-radius: 0.25rem;
-  background: #ffffff;
-  aspect-ratio: 4 / 3;
 
   img {
     display: block;
     width: 100%;
-    height: 100%;
-    object-fit: contain;
+    height: auto;
+    border-radius: 0.25rem;
   }
-}
 
-.research-theme .research-question {
-  margin-bottom: 0.75rem;
-  color: var(--global-text-color-light);
-  font-size: 1.05rem;
-  font-style: italic;
+  figcaption {
+    margin-top: 0.6rem;
+    color: var(--global-text-color-light);
+    font-size: 0.85rem;
+    line-height: 1.45;
+  }
 }
 
 .research-work {
@@ -1149,58 +1149,60 @@ h3 {
   list-style: none;
 
   li {
-    margin-bottom: 0.45rem;
-    font-size: 0.95rem;
-    line-height: 1.5;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 8rem;
+    gap: 1rem;
+    border-bottom: 1px solid var(--global-divider-color);
+    padding: 0.6rem 0;
+    line-height: 1.45;
+  }
+
+  a,
+  strong {
+    font-weight: 600;
+  }
+
+  p {
+    margin-top: 0.1rem;
+    font-size: 0.92rem;
   }
 
   span {
     color: var(--global-text-color-light);
     font-size: 0.85rem;
+    text-align: right;
   }
 }
 
 .research-funding {
   border-top: 1px solid var(--global-divider-color);
-  padding-top: 2rem;
+  padding-top: 1.5rem;
 
   h2 {
-    margin: 0 0 0.35rem;
-    font-size: 1.5rem;
+    margin: 0 0 0.6rem;
+    font-size: 1.25rem;
     font-weight: 700;
   }
 
-  ul {
-    margin: 1rem 0 0;
-    padding: 0;
-    list-style: none;
+  p {
+    margin-bottom: 0.4rem;
+    font-size: 0.95rem;
   }
-
-  li {
-    display: grid;
-    grid-template-columns: 4rem minmax(0, 1fr);
-    margin-bottom: 1rem;
-  }
-
-  li p {
-    margin: 0.1rem 0 0;
-    color: var(--global-text-color-light);
-    font-size: 0.9rem;
-  }
-}
-
-.research-year {
-  color: var(--global-text-color-light);
 }
 
 .research-more {
-  margin-top: 2rem;
+  margin-top: 1.5rem;
 }
 
 @media (max-width: 767px) {
   .research-theme {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
+    margin-bottom: 3rem;
+  }
+
+  .research-work li {
+    grid-template-columns: minmax(0, 1fr) 6.5rem;
   }
 }
 
