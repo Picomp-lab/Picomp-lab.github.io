@@ -1025,19 +1025,26 @@ h3 {
 .publication-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  margin-top: 0.75rem;
-  font-size: 0.9rem;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+  font-size: 0.85rem;
 
   a {
-    color: #4d4742;
-    text-decoration: underline;
-    text-decoration-color: #c5bdb5;
-    text-underline-offset: 0.18em;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.25rem;
+    padding: 0.2rem 0.65rem;
+    color: var(--global-text-color);
+    line-height: 1.5;
+    text-decoration: none;
 
-    &:hover {
-      color: var(--global-text-color);
-      text-decoration-color: var(--global-text-color);
+    &:hover,
+    &:focus-visible {
+      border-color: var(--global-theme-color);
+      color: var(--global-theme-color);
+      text-decoration: none;
     }
   }
 }
