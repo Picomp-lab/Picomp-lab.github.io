@@ -1202,15 +1202,15 @@ h3 {
     display: contents;
   }
 
-  #llm-agents-hpc {
-    order: 2;
-  }
-
-  #ai-accelerators {
+  #ai-for-science {
     order: 1;
   }
 
-  #ai-for-science {
+  #ai-accelerators {
+    order: 2;
+  }
+
+  #llm-agents-hpc {
     order: 3;
   }
 }
