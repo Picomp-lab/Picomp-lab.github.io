@@ -39,27 +39,6 @@ nav_order: 3
       </ul>
     </div>
   </section>
-  <section class="research-card" id="llm-agents-hpc">
-    <img src="{{ '/assets/img/research/frontier-supercomputer.webp' | relative_url }}" alt="Rows of cabinets in the Frontier supercomputer" width="1100" height="520" loading="lazy">
-    <div class="research-card-body">
-      <h2>LLM Agents for HPC</h2>
-      <p class="research-lead">We study how large language models can automate the development, translation, and optimization of high-performance scientific software. Our work combines rigorous benchmarking with multi-agent workflows that use profiling and validation to produce correct, efficient code across heterogeneous architectures.</p>
-      <ul class="research-projects">
-        <li>
-          <h3><a href="https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap282.html" target="_blank" rel="noopener noreferrer">SZ-Gen</a></h3>
-          <p class="research-venue">SC 2026</p>
-          <p>Agents translate simple kernels well but struggle with full applications. SZ-Gen has separate agents plan, write, profile, and validate the code, so each new attempt builds on measured results across NVIDIA, AMD, and Cerebras hardware.</p>
-        </li>
-        <li>
-          <h3><a href="https://doi.org/10.1109/IPDPSW71298.2026.00111" target="_blank" rel="noopener noreferrer">Evaluating LLM Coding Agents</a></h3>
-          <p class="research-venue">IPDPS 2026, HPAI4S Workshop</p>
-          <p>Passing tests is not enough for high-performance code. This study follows agents as they write scientific data compressors for GPUs and Cerebras, and examines how fast the code gets, when progress stalls, and why it fails.</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-  </div>
-  <div class="research-column">
   <section class="research-card" id="ai-accelerators">
     <img src="{{ '/assets/img/research/silicon-wafer.webp' | relative_url }}" alt="Silicon wafer covered with chips, reflecting rainbow colors" width="1100" height="520" loading="lazy">
     <div class="research-card-body">
@@ -84,6 +63,8 @@ nav_order: 3
       </ul>
     </div>
   </section>
+  </div>
+  <div class="research-column">
   <section class="research-card" id="ai-for-science">
     <img src="{{ '/assets/img/research/hurricane-isabel.webp' | relative_url }}" alt="Eye of Hurricane Isabel seen from the International Space Station" width="1100" height="520" loading="lazy">
     <div class="research-card-body">
@@ -114,6 +95,25 @@ nav_order: 3
           <h3><a href="https://doi.org/10.1109/SC41405.2020.00067" target="_blank" rel="noopener noreferrer">Smart-PGSim</a></h3>
           <p class="research-venue">SC 2020</p>
           <p>Power grid solvers converge faster from a good first guess. A neural network supplies it, and the solver keeps the answer optimal.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="research-card" id="llm-agents-hpc">
+    <img src="{{ '/assets/img/research/frontier-supercomputer.webp' | relative_url }}" alt="Rows of cabinets in the Frontier supercomputer" width="1100" height="520" loading="lazy">
+    <div class="research-card-body">
+      <h2>LLM Agents for HPC</h2>
+      <p class="research-lead">We study how large language models can automate the development, translation, and optimization of high-performance scientific software. Our work combines rigorous benchmarking with multi-agent workflows that use profiling and validation to produce correct, efficient code across heterogeneous architectures.</p>
+      <ul class="research-projects">
+        <li>
+          <h3><a href="https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap282.html" target="_blank" rel="noopener noreferrer">SZ-Gen</a></h3>
+          <p class="research-venue">SC 2026</p>
+          <p>Agents translate simple kernels well but struggle with full applications. SZ-Gen has separate agents plan, write, profile, and validate the code, so each new attempt builds on measured results across NVIDIA, AMD, and Cerebras hardware.</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1109/IPDPSW71298.2026.00111" target="_blank" rel="noopener noreferrer">Evaluating LLM Coding Agents</a></h3>
+          <p class="research-venue">IPDPS 2026, HPAI4S Workshop</p>
+          <p>Passing tests is not enough for high-performance code. This study follows agents as they write scientific data compressors for GPUs and Cerebras, and examines how fast the code gets, when progress stalls, and why it fails.</p>
         </li>
       </ul>
     </div>
