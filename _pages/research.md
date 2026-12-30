@@ -47,7 +47,7 @@ nav_order: 3
       <p>Code that passes its tests can still be slow, and code tuned for one architecture may perform poorly on another. We benchmark LLM coding agents on scientific data compression and design multi-agent workflows that profile, validate, and improve their own output.</p>
       <h3>Selected work</h3>
       <ul class="research-work">
-        <li><a href="https://github.com/Picomp-lab/SZ-Gen" target="_blank" rel="noopener noreferrer">LLM Agents Meet Lossy Compression</a> benchmarks and optimizes agent-written compressors across HPC architectures. <span>SC'26</span></li>
+        <li><a href="https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap282.html" target="_blank" rel="noopener noreferrer">LLM Agents Meet Lossy Compression</a> benchmarks and optimizes agent-written compressors across HPC architectures. <span>SC'26</span></li>
         <li><a href="https://doi.org/10.1109/IPDPSW71298.2026.00111" target="_blank" rel="noopener noreferrer">Evaluating LLM Coding Agents</a> examines performance, convergence, and failure modes on GPUs and Cerebras. <span>IPDPS HPAI4S'26 Workshop</span></li>
       </ul>
     </div>
