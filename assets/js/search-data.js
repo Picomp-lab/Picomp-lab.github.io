@@ -405,6 +405,11 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
+            },},{id: "news-publications",
+          title: 'Publications',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/publications/";
             },},{id: "news-the-picomp-lab-has-been-lauched-in-florida-internationl-university-at-miami-fl",
           title: 'The Picomp lab has been lauched in Florida Internationl University at Miami, FL....',
           description: "",
