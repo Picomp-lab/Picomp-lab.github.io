@@ -32,34 +32,42 @@ nav: true
       <div class="person-meta">
         <p class="person-name">Shouwei Gao</p>
         <p class="person-role">Ph.D. student (Fall 2023&ndash;)</p>
-        <p class="person-contact"><a href="mailto:gaosho@oregonstate.edu">Email</a></p>
+        <p class="person-contact">
+          <a href="https://github.com/shwgao" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
       </div>
-      <p class="person-bio">Shouwei's research interests include AI for science, large-scale ML/AI models, and explainable AI.</p>
+      <p class="person-bio">Shouwei's research interests include efficient LLM serving, GPU memory optimization, and scientific machine learning.</p>
     </li>
     <li class="person">
       <img class="person-photo" src="{{ '/assets/img/Arunavo.jpg' | relative_url }}" alt="Arunavo Dey">
       <div class="person-meta">
         <p class="person-name">Arunavo Dey</p>
         <p class="person-role">Ph.D. student (Fall 2025&ndash;)</p>
-        <p class="person-contact"><a href="mailto:deyaru@oregonstate.edu">Email</a></p>
+        <p class="person-contact">
+          <a href="https://github.com/ArunavoDey" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
       </div>
-      <p class="person-bio">Arunavo's research interests include high-performance computing and system optimization for agentic AI workflows.</p>
+      <p class="person-bio">Arunavo's research interests include agentic AI workflows for high-performance computing, learning-based performance modeling, and machine learning compilers.</p>
     </li>
     <li class="person">
       <img class="person-photo" src="{{ '/assets/img/Changqing.jpg' | relative_url }}" alt="Changqing Li">
       <div class="person-meta">
         <p class="person-name">Changqing Li</p>
         <p class="person-role">Ph.D. student (Fall 2025&ndash;)</p>
-        <p class="person-contact"><a href="mailto:lic24@oregonstate.edu">Email</a></p>
+        <p class="person-contact">
+          <a href="https://www.linkedin.com/in/changqing-li-4b1243324/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
       </div>
-      <p class="person-bio">Changqing's research interests include AI accelerators and system optimization for LLMs.</p>
+      <p class="person-bio">Changqing's research interests include LLM agents for HPC code generation and optimization, vector search on wafer-scale AI accelerators, and lossy compression.</p>
     </li>
     <li class="person">
       <img class="person-photo" src="{{ '/assets/img/xulu.png' | relative_url }}" alt="Xulu Chu">
       <div class="person-meta">
         <p class="person-name">Xulu Chu</p>
         <p class="person-role">Ph.D. student (Spring 2026&ndash;)</p>
-        <p class="person-contact"><a href="mailto:chuxu@oregonstate.edu">Email</a></p>
+        <p class="person-contact">
+          <a href="https://github.com/Maricaya" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
       </div>
       <p class="person-bio">Xulu's research interests include AI accelerators and system optimization for LLMs.</p>
     </li>
@@ -74,16 +82,20 @@ nav: true
       <div class="person-meta">
         <p class="person-name">Tse-Ting Lin</p>
         <p class="person-role">Master's student (Spring 2026&ndash;)</p>
-        <p class="person-contact"><a href="mailto:lintse@oregonstate.edu">Email</a></p>
+        <p class="person-contact">
+          <a href="https://github.com/Lucien1999s" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
       </div>
-      <p class="person-bio">Tse-Ting's research interests include system optimization of RAG and AI agents.</p>
+      <p class="person-bio">Tse-Ting's research interests include LLM inference optimization, KV cache efficiency, and system optimization for RAG and AI agents.</p>
     </li>
     <li class="person">
       <img class="person-photo" src="{{ '/assets/img/boss.jpg' | relative_url }}" alt="Phannawich Jadpotwanich">
       <div class="person-meta">
         <p class="person-name">Phannawich Jadpotwanich</p>
         <p class="person-role">Master's student (Summer 2026&ndash;)</p>
-        <p class="person-contact"><a href="mailto:jadpotwp@oregonstate.edu">Email</a></p>
+        <p class="person-contact">
+          <a href="https://www.linkedin.com/in/phannawich/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
       </div>
       <p class="person-bio">Phannawich's research interests include system optimization of AI agents.</p>
     </li>
@@ -95,14 +107,6 @@ nav: true
   <ul class="detail-list">
     <li><a href="https://www.linkedin.com/in/jiyapradhan/" target="_blank">Jiya Pradhan</a></li>
     <li><a href="https://www.linkedin.com/in/wade-owojori/" target="_blank">Ayowade (Wade) Owojori</a></li>
-  </ul>
-</div>
-
-<div class="people-group">
-  <h2 class="section-title">Research Interns</h2>
-  <ul class="detail-list">
-    <li>Shanlin Liu</li>
-    <li>Caichen Deng</li>
   </ul>
 </div>
 

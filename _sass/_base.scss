@@ -938,7 +938,6 @@ h3 {
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  border: 1px solid var(--global-divider-color);
   border-radius: 0.25rem;
   background: #ffffff;
 
@@ -999,6 +998,13 @@ h3 {
     color: #948a82;
     font-size: 0.8rem;
   }
+}
+
+.publication-summary {
+  margin-top: 0.6rem;
+  color: var(--global-text-color);
+  font-size: 0.95rem;
+  line-height: 1.5;
 }
 
 .publication-tags {
