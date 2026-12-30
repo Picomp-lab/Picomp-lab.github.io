@@ -66,7 +66,9 @@ nav_order: 5
       <div class="publication-tags"><span>High-Performance Computing</span><span>LLM Systems</span></div>
       <div class="publication-links">
         <a href="https://sc26.conference-program.com/presentation/?id=pap282&amp;sess=sess224" target="_blank" rel="noopener noreferrer" aria-label="Conference: LLM Agents Meet Lossy Compression"><i class="ti ti-calendar-event" aria-hidden="true"></i>Conference</a>
+        <a href="https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap282.html" target="_blank" rel="noopener noreferrer" aria-label="Proceedings: LLM Agents Meet Lossy Compression"><i class="ti ti-file-text" aria-hidden="true"></i>Proceedings</a>
         <a href="https://github.com/Picomp-lab/SZ-Gen" target="_blank" rel="noopener noreferrer" aria-label="Code: LLM Agents Meet Lossy Compression"><i class="ti ti-brand-github" aria-hidden="true"></i>Code</a>
+        <a href="{{ '/slides/publication/SC26-LLM-Agents-Lossy-Compression.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Slides: LLM Agents Meet Lossy Compression"><i class="ti ti-presentation" aria-hidden="true"></i>Slides</a>
       </div>
     </article>
 
@@ -93,6 +95,7 @@ nav_order: 5
         <a href="https://doi.org/10.1145/3797905.3800525" target="_blank" rel="noopener noreferrer" aria-label="Paper: FLYING SERVING"><i class="ti ti-file-text" aria-hidden="true"></i>Paper</a>
         <a href="https://arxiv.org/abs/2602.22593" target="_blank" rel="noopener noreferrer" aria-label="arXiv: FLYING SERVING"><i class="ti ti-file-text" aria-hidden="true"></i>arXiv</a>
         <a href="https://github.com/Picomp-lab/Flying-Serving" target="_blank" rel="noopener noreferrer" aria-label="Code: FLYING SERVING"><i class="ti ti-brand-github" aria-hidden="true"></i>Code</a>
+        <a href="{{ '/slides/publication/ICS26-Flying-Serving.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Slides: FLYING SERVING"><i class="ti ti-presentation" aria-hidden="true"></i>Slides</a>
       </div>
     </article>
 
