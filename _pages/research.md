@@ -6,72 +6,119 @@ nav: true
 nav_order: 3
 ---
 
-<p class="research-intro">We make large-scale AI and scientific computing faster, leaner, and more dependable. Our work spans algorithms, runtime systems, and emerging hardware, organized around four themes.</p>
+<p class="research-intro">We make large-scale AI and scientific computing faster, leaner, and more dependable.</p>
 
-<div class="research-themes">
-  <section class="research-theme" id="llm-ml-systems">
-    <figure class="research-figure"><img src="{{ '/assets/img/research/llm-ml-systems.webp' | relative_url }}" alt="Stacked memory blocks rising to a peak and falling again over one training step" width="1200" height="800" loading="lazy"><figcaption>Illustration: GPU memory during one training step. Orange marks the blocks behind the peak.</figcaption></figure>
-    <div class="research-body">
+<div class="research-grid">
+  <div class="research-column">
+  <section class="research-card" id="llm-ml-systems">
+    <img src="{{ '/assets/img/research/gpu-die.webp' | relative_url }}" alt="Close-up of an NVIDIA GPU die" width="1100" height="520" loading="lazy">
+    <div class="research-card-body">
       <h2>Efficient LLM and ML Systems</h2>
-      <p>Memory and parallelism decide whether a large model runs at all, and how fast. We build tools that find where GPU memory goes, runtimes that adapt while a model is serving, and partitioning methods that fit large training jobs on fewer devices.</p>
-      <h3>Selected work</h3>
-      <ul class="research-work">
-        <li><div><strong>PeakPilot</strong><p>Traces the GPU memory peak to the responsible code and validates memory-saving edits.</p></div><span>IPDPS'27</span></li>
-        <li><div><a href="https://doi.org/10.1145/3797905.3800525" target="_blank" rel="noopener noreferrer">Flying Serving</a><p>Switches between data and tensor parallelism online while serving LLMs.</p></div><span>ICS'26<br>Best Paper nominee</span></li>
-        <li><div><a href="https://doi.org/10.1145/3575693.3575725" target="_blank" rel="noopener noreferrer">Betty</a><p>Splits large GNN batches into balanced micro-batches.</p></div><span>ASPLOS'23</span></li>
-        <li><div><a href="https://doi.org/10.1145/3447786.3456251" target="_blank" rel="noopener noreferrer">Tahoe</a><p>Speeds up decision-tree ensemble inference on GPUs.</p></div><span>EuroSys'21</span></li>
+      <p class="research-lead">We help large models train and serve within limited GPU memory.</p>
+      <ul class="research-projects">
+        <li>
+          <h3>PeakPilot</h3>
+          <p class="research-venue">IPDPS 2027</p>
+          <p>Running out of GPU memory often comes down to one brief peak. PeakPilot traces that peak to the code that causes it, edits the code, and checks each fix by running it.</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1145/3797905.3800525" target="_blank" rel="noopener noreferrer">Flying Serving</a></h3>
+          <p class="research-venue">ICS 2026, Best Paper nominee</p>
+          <p>Data parallelism handles heavy traffic; tensor parallelism answers each request faster. Flying Serving switches between them as load changes, without restarting.</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1145/3575693.3575725" target="_blank" rel="noopener noreferrer">Betty</a></h3>
+          <p class="research-venue">ASPLOS 2023</p>
+          <p>Large graph neural network batches may not fit on a GPU. Betty splits them into balanced micro-batches with little repeated work, so even one GPU can train them.</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1145/3447786.3456251" target="_blank" rel="noopener noreferrer">Tahoe</a></h3>
+          <p class="research-venue">EuroSys 2021</p>
+          <p>Decision trees scatter memory accesses, which slows GPUs. Tahoe rearranges tree nodes and groups similar trees so that threads read nearby memory.</p>
+        </li>
       </ul>
     </div>
   </section>
-
-  <section class="research-theme" id="ai-accelerators">
-    <figure class="research-figure"><img src="{{ '/assets/img/research/ai-accelerators.webp' | relative_url }}" alt="Grid of processing elements on a wafer with orange lines where traffic concentrates" width="1200" height="800" loading="lazy"><figcaption>Illustration: traffic across a wafer-scale mesh. Orange marks congested routes.</figcaption></figure>
-    <div class="research-body">
-      <h2>Emerging AI Accelerators</h2>
-      <p>Wafer-scale engines place compute and memory side by side, so habits learned on GPUs do not always carry over. We study how irregular and sparse workloads behave on this hardware, and redesign them to match its communication and memory layout.</p>
-      <h3>Selected work</h3>
-      <ul class="research-work">
-        <li><div><a href="https://github.com/Picomp-lab/WaferVS" target="_blank" rel="noopener noreferrer">Selectivity inversion of vector search</a><p>Shows why scoring fewer vectors can run slower on a wafer-scale engine.</p></div><span>HPCA'27</span></li>
-        <li><div><a href="https://doi.org/10.1145/3731599.3767395" target="_blank" rel="noopener noreferrer">Phoenix</a><p>Keeps foundation models sparse through fine-tuning and inference.</p></div><span>ExHetAI'25<br>SC Workshop</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="research-theme" id="llm-agents-hpc">
-    <figure class="research-figure"><img src="{{ '/assets/img/research/llm-agents-hpc.webp' | relative_url }}" alt="Search tree with many short branches and one highlighted path rising to the best result" width="1200" height="800" loading="lazy"><figcaption>Illustration: agents explore many code variants and keep the path that improves.</figcaption></figure>
-    <div class="research-body">
+  <section class="research-card" id="llm-agents-hpc">
+    <img src="{{ '/assets/img/research/frontier-supercomputer.webp' | relative_url }}" alt="Rows of cabinets in the Frontier supercomputer" width="1100" height="520" loading="lazy">
+    <div class="research-card-body">
       <h2>LLM Agents for HPC</h2>
-      <p>Code that passes its tests can still be slow, and code tuned for one architecture may perform poorly on another. We benchmark LLM coding agents on scientific data compression and design multi-agent workflows that profile, validate, and improve their own output.</p>
-      <h3>Selected work</h3>
-      <ul class="research-work">
-        <li><div><a href="https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap282.html" target="_blank" rel="noopener noreferrer">LLM Agents Meet Lossy Compression</a><p>Benchmarks and optimizes agent-written compressors across HPC architectures.</p></div><span>SC'26</span></li>
-        <li><div><a href="https://doi.org/10.1109/IPDPSW71298.2026.00111" target="_blank" rel="noopener noreferrer">Evaluating LLM Coding Agents</a><p>Examines performance, convergence, and failure modes on GPUs and Cerebras.</p></div><span>HPAI4S'26<br>IPDPS Workshop</span></li>
+      <p class="research-lead">We study whether AI agents can write scientific code that is fast as well as correct.</p>
+      <ul class="research-projects">
+        <li>
+          <h3><a href="https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap282.html" target="_blank" rel="noopener noreferrer">SZ-Gen</a></h3>
+          <p class="research-venue">SC 2026</p>
+          <p>Agents translate simple kernels well but struggle with full applications. SZ-Gen has separate agents plan, write, profile, and validate the code, so each new attempt builds on measured results across NVIDIA, AMD, and Cerebras hardware.</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1109/IPDPSW71298.2026.00111" target="_blank" rel="noopener noreferrer">Evaluating LLM Coding Agents</a></h3>
+          <p class="research-venue">IPDPS 2026, HPAI4S Workshop</p>
+          <p>Passing tests is not enough for high-performance code. This study follows agents as they write scientific data compressors for GPUs and Cerebras, and examines how fast the code gets, when progress stalls, and why it fails.</p>
+        </li>
       </ul>
     </div>
   </section>
-
-  <section class="research-theme" id="ai-for-science">
-    <figure class="research-figure"><img src="{{ '/assets/img/research/ai-for-science.webp' | relative_url }}" alt="Alternating vortices trailing behind a cylinder in a fluid flow" width="1200" height="800" loading="lazy"><figcaption>Simulated flow behind a cylinder, the kind of costly simulation that surrogates speed up.</figcaption></figure>
-    <div class="research-body">
+  </div>
+  <div class="research-column">
+  <section class="research-card" id="ai-accelerators">
+    <img src="{{ '/assets/img/research/silicon-wafer.webp' | relative_url }}" alt="Silicon wafer covered with chips, reflecting rainbow colors" width="1100" height="520" loading="lazy">
+    <div class="research-card-body">
+      <h2>Emerging AI Accelerators</h2>
+      <p class="research-lead">We rethink algorithms for wafer-scale chips, where moving data can cost more than computing on it.</p>
+      <ul class="research-projects">
+        <li>
+          <h3><a href="https://github.com/Picomp-lab/WaferVS" target="_blank" rel="noopener noreferrer">Selectivity Inversion</a></h3>
+          <p class="research-venue">HPCA 2027</p>
+          <p>Vector search indexes save time by scoring fewer vectors. On a wafer-scale engine, we show that this can backfire: irregular communication can make an index slower than scanning everything.</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1145/3731599.3767395" target="_blank" rel="noopener noreferrer">Phoenix</a></h3>
+          <p class="research-venue">SC 2025, ExHetAI Workshop</p>
+          <p>Sparse models are cheaper to run, but merging in a fine-tuned adapter usually makes them dense again. Phoenix gives the adapter the same sparsity pattern, so the model stays sparse from fine-tuning through inference.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <section class="research-card" id="ai-for-science">
+    <img src="{{ '/assets/img/research/hurricane-isabel.webp' | relative_url }}" alt="Eye of Hurricane Isabel seen from the International Space Station" width="1100" height="520" loading="lazy">
+    <div class="research-card-body">
       <h2>AI for Science</h2>
-      <p>Neural-network surrogates can replace costly parts of a simulation, but only if they are accurate, compact, and reliable. We automate how surrogates are built, detect when they should not be trusted, and apply them to power grids, fluids, and hurricanes.</p>
-      <h3>Selected work</h3>
-      <ul class="research-work">
-        <li><div><a href="https://doi.org/10.1109/IPDPS65963.2026.00061" target="_blank" rel="noopener noreferrer">LUMOS</a><p>Selects input features and prunes model parameters together during training.</p></div><span>IPDPS'26</span></li>
-        <li><div><a href="https://doi.org/10.1109/CloudSummit68932.2026.00014" target="_blank" rel="noopener noreferrer">Reliable ML surrogates</a><p>Detects distribution shift before a prediction is trusted.</p></div><span>Cloud Summit'26</span></li>
-        <li><div><a href="https://ojs.aaai.org/index.php/AAAI-SS/article/view/35581" target="_blank" rel="noopener noreferrer">HurriCast</a><p>Generates synthetic hurricane tracks from historical records.</p></div><span>AAAI'25<br>Spring Symposium</span></li>
-        <li><div><a href="https://doi.org/10.1145/3588195.3592985" target="_blank" rel="noopener noreferrer">Auto-HPCnet</a><p>Automates building surrogates that meet quality constraints.</p></div><span>HPDC'23</span></li>
-        <li><div><a href="https://doi.org/10.1109/SC41405.2020.00067" target="_blank" rel="noopener noreferrer">Smart-PGSim</a><p>Predicts starting points that speed up power grid optimization.</p></div><span>SC'20</span></li>
+      <p class="research-lead">We build learned models that stand in for costly simulations, and check when they can be trusted.</p>
+      <ul class="research-projects">
+        <li>
+          <h3><a href="https://doi.org/10.1109/IPDPS65963.2026.00061" target="_blank" rel="noopener noreferrer">LUMOS</a></h3>
+          <p class="research-venue">IPDPS 2026</p>
+          <p>Choosing inputs and shrinking a model are usually separate steps. LUMOS learns both at once during training.</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1109/CloudSummit68932.2026.00014" target="_blank" rel="noopener noreferrer">Reliable Surrogates</a></h3>
+          <p class="research-venue">IEEE Cloud Summit 2026</p>
+          <p>A surrogate can fail on data unlike its training set. This work detects that shift before a prediction is used.</p>
+        </li>
+        <li>
+          <h3><a href="https://ojs.aaai.org/index.php/AAAI-SS/article/view/35581" target="_blank" rel="noopener noreferrer">HurriCast</a></h3>
+          <p class="research-venue">AAAI 2025 Spring Symposium</p>
+          <p>Strong hurricanes are rare, so records are limited. HurriCast generates synthetic tracks from historical ones.</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1145/3588195.3592985" target="_blank" rel="noopener noreferrer">Auto-HPCnet</a></h3>
+          <p class="research-venue">HPDC 2023</p>
+          <p>Building a surrogate by hand is slow. Auto-HPCnet automates it while meeting the application's quality target.</p>
+        </li>
+        <li>
+          <h3><a href="https://doi.org/10.1109/SC41405.2020.00067" target="_blank" rel="noopener noreferrer">Smart-PGSim</a></h3>
+          <p class="research-venue">SC 2020</p>
+          <p>Power grid solvers converge faster from a good first guess. A neural network supplies it, and the solver keeps the answer optimal.</p>
+        </li>
       </ul>
     </div>
   </section>
-
+  </div>
 </div>
 
-<section class="research-funding" id="funding">
-  <h2>Supported by</h2>
-  <p><strong>U.S. Department of Energy:</strong> <a href="https://science.osti.gov/-/media/funding/pdf/Awards-Lists/2026/GM-RFA-Awards-List.pdf" target="_blank" rel="noopener noreferrer">Genesis Mission</a> (agentic LLM workflows for AI accelerators) and an Argonne National Laboratory subaward.</p>
-  <p><strong>National Science Foundation:</strong> <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2505118" target="_blank" rel="noopener noreferrer">OAC Core</a> (AI surrogates for power grid simulation), <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2417849&amp;HistoricalAwards=false" target="_blank" rel="noopener noreferrer">CyberTraining</a> (environmental science workforce), and NAIRR Pilot computing resources.</p>
-</section>
-
 <p class="research-more">See all papers, code, and slides on the <a href="{{ '/publications/' | relative_url }}">Publications</a> page.</p>
+
+<div class="research-notes">
+  <p>Supported by the U.S. Department of Energy, the National Science Foundation, and Argonne National Laboratory.</p>
+  <p>Photos, cropped: <a href="https://commons.wikimedia.org/wiki/File:Nvidia_G71_die_shot_-_39984187741.jpg" target="_blank" rel="noopener noreferrer">NVIDIA GPU die</a> by Martijn Boer (public domain); <a href="https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg" target="_blank" rel="noopener noreferrer">silicon wafer</a> by Peellden (<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Frontier_Supercomputer_(2).jpg" target="_blank" rel="noopener noreferrer">Frontier supercomputer</a> by OLCF at ORNL (<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Hurricane_Isabel_eye_from_ISS_(edit_1).jpg" target="_blank" rel="noopener noreferrer">Hurricane Isabel</a> by NASA astronaut Ed Lu (public domain).</p>
+</div>
