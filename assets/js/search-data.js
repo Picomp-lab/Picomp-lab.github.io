@@ -405,11 +405,6 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-publications",
-          title: 'Publications',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/publications/";
             },},{id: "news-the-picomp-lab-has-been-lauched-in-florida-internationl-university-at-miami-fl",
           title: 'The Picomp lab has been lauched in Florida Internationl University at Miami, FL....',
           description: "",
@@ -505,6 +500,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-our-paper-when-less-work-costs-more-selectivity-inversion-of-vector-search-on-wafer-scale-engine-has-been-accepted-to-hpca-27-with-an-acceptance-rate-of-just-17-9-this-year",
           title: 'Our paper “When Less Work Costs More: Selectivity Inversion of Vector Search on...',
+          description: "",
+          section: "News",},{id: "news-our-paper-peakpilot-peak-memory-optimization-through-hierarchical-memory-attribution-and-runtime-feedback-has-been-accepted-to-ipdps-27-with-an-acceptance-rate-of-just-17-this-year",
+          title: 'Our paper “PeakPilot: Peak-Memory Optimization through Hierarchical Memory Attribution and Runtime Feedback” has...',
           description: "",
           section: "News",},{id: "projects-axolotl",
           title: 'Axolotl',
